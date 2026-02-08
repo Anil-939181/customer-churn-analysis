@@ -21,10 +21,7 @@ env/
 # macOS
 .DS_Store
 
-# Data and models (do not commit large or sensitive data)
-data/
-model/
-*.pkl
+
 *.joblib
 
 # Logs
